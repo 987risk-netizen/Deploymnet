@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dashboard - Event Registration</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header><h1>My Simple Site</h1></header>
+  <nav><a href="index.html">Home</a> <a href="about.html">About</a> <a href="events.html">Events</a> <a href="contact.html">Contact</a> <a href="registration.html">Register</a></nav>
+  <main>
+    <div class="card">
+      <h1>Welcome to Your Dashboard</h1>
+      <h2>Registration Successful!</h2>
+      <p>Thank you for registering, <strong>{{ user['name'] }}</strong>!</p>
+      
+      <div style="margin-top: 20px;">
+        <h3>Your Registration Details:</h3>
+        <p><strong>Name:</strong> {{ user['name'] }}</p>
+        <p><strong>Email:</strong> {{ user['email'] }}</p>
+        <p><strong>Mobile:</strong> {{ user['mobile'] }}</p>
+        <p><strong>Event:</strong> {{ user['event'] }}</p>
+        <p><strong>Registered at (UTC):</strong> {{ user['created_at'] }}</p>
+      </div>
+      
+      <div style="margin-top: 30px;">
+        <a href="/registration" style="display: inline-block; background: #4CAF50; color: white; padding: 10px 20px; text-decoration: none; border-radius: 6px;">Register Another User</a>
+      </div>
+    </div>
+  </main>
+  <footer>© 2025 Simple Site</footer>
+</body>
+</html>
